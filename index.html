@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriftWear | Modern Essentials</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">
+            DriftWear.
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Shop All</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#about">Our Story</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="cart-btn" aria-label="Cart">
+                Cart (0)
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?q=80&w=2000&auto=format&fit=crop"
+                    alt="Hero Lifestyle">
+            </div>
+            <div class="hero-content">
+                <h1>Elevate your everyday.</h1>
+                <p>Discover our latest collection of premium, sustainable essentials designed for modern living.</p>
+                <div class="hero-actions">
+                    <a href="#collections" class="btn primary-btn">Shop the Collection</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Marquee -->
+        <div class="marquee-container">
+            <div class="marquee-content">
+                FREE SHIPPING ON ORDERS OVER $100 • FREE RETURNS • SUSTAINABLY SOURCED • FREE SHIPPING ON ORDERS OVER
+                $100 • FREE RETURNS • SUSTAINABLY SOURCED •
+            </div>
+        </div>
+
+        <!-- Collections Section -->
+        <section id="collections" class="collections">
+            <div class="section-header">
+                <h2>Featured Categories</h2>
+                <a href="#" class="view-all">View All Products &rarr;</a>
+            </div>
+
+            <div class="category-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="sport">Sport</button>
+                <button class="filter-btn" data-filter="winter">Winter</button>
+                <button class="filter-btn" data-filter="summer">Summer</button>
+            </div>
+
+            <div class="product-grid">
+
+                <!-- Sport Card 1 -->
+                <article class="product-card" data-category="sport">
+                    <div class="product-image-container">
+                        <img src="img/sport_casual.png" alt="Casual Sportswear" class="product-image">
+                        <div class="quick-add">Quick Add</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-category">Activewear</span>
+                            <span class="product-price">$85.00</span>
+                        </div>
+                        <h3 class="product-title">Performance Studio Set</h3>
+                        <p class="product-colors">+ 3 Colors</p>
+                    </div>
+                </article>
+
+                <!-- Sport Card 2 -->
+                <article class="product-card" data-category="sport">
+                    <div class="product-image-container">
+                        <img src="img/sport_casual_2.png" alt="Lightweight Running Jacket" class="product-image">
+                        <div class="product-badge new-badge">New</div>
+                        <div class="quick-add">Quick Add</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-category">Outerwear</span>
+                            <span class="product-price">$120.00</span>
+                        </div>
+                        <h3 class="product-title">Aero Running Jacket</h3>
+                        <p class="product-colors">+ 2 Colors</p>
+                    </div>
+                </article>
+
+                <!-- Winter Card 1 -->
+                <article class="product-card" data-category="winter">
+                    <div class="product-image-container">
+                        <img src="img/winter_casual.png" alt="Casual Winter Coat" class="product-image">
+                        <div class="product-badge">Best Seller</div>
+                        <div class="quick-add">Quick Add</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-category">Outerwear</span>
+                            <span class="product-price">$240.00</span>
+                        </div>
+                        <h3 class="product-title">Alpine Down Parka</h3>
+                        <p class="product-colors">+ 2 Colors</p>
+                    </div>
+                </article>
+
+                <!-- Winter Card 2 -->
+                <article class="product-card" data-category="winter">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1551028719-001dd92e1af3?q=80&w=600&auto=format&fit=crop"
+                            alt="Merino Wool Beanie" class="product-image">
+                        <div class="quick-add">Quick Add</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-category">Accessories</span>
+                            <span class="product-price">$35.00</span>
+                        </div>
+                        <h3 class="product-title">Merino Wool Knit Beanie</h3>
+                        <p class="product-colors">+ 5 Colors</p>
+                    </div>
+                </article>
+
+                <!-- Summer Card 1 -->
+                <article class="product-card" data-category="summer">
+                    <div class="product-image-container">
+                        <img src="img/summer_casual.png" alt="Casual Summer Wear" class="product-image">
+                        <div class="product-badge new-badge">New</div>
+                        <div class="quick-add">Quick Add</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-category">Resort</span>
+                            <span class="product-price">$65.00</span>
+                        </div>
+                        <h3 class="product-title">Breeze Linen Shirt</h3>
+                        <p class="product-colors">+ 4 Colors</p>
+                    </div>
+                </article>
+
+                <!-- Summer Card 2 -->
+                <article class="product-card" data-category="summer">
+                    <div class="product-image-container">
+                        <img src="img/summer_casual_2.png" alt="Summer Hat and Sunglasses" class="product-image">
+                        <div class="quick-add">Quick Add</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-category">Accessories</span>
+                            <span class="product-price">$45.00</span>
+                        </div>
+                        <h3 class="product-title">Oasis Sun Shield Bundle</h3>
+                        <p class="product-colors">One Size</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Story Section -->
+        <section id="about" class="story-section">
+            <div class="story-image">
+                <img src="https://images.unsplash.com/photo-1558769132-cb1fac0840c2?q=80&w=1000&auto=format&fit=crop"
+                    alt="Fabric details">
+            </div>
+            <div class="story-content">
+                <h2>Quality without compromise.</h2>
+                <p>We source the finest organic cotton and recycled materials to create garments that look good, feel
+                    incredible, and respect the planet. Every piece in our collection is designed to be a timeless
+                    staple in your wardrobe.</p>
+                <a href="#" class="btn secondary-btn">Read Our Story</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <div class="logo">DriftWear.</div>
+                <p>Modern essentials for the mindful individual.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">Collections</a></li>
+                    <li><a href="#">Sale</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 DriftWear. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
